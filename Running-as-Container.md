@@ -10,3 +10,6 @@
 
     - Discover NFS exports (lists what shares are available via NFS on your storage)   
       ``` showmount --exports _my-server_```
+
+# HomeAssistant on Kubernetes
+- https://randombytes.substack.com/p/home-assistant-on-kubernetes-more
