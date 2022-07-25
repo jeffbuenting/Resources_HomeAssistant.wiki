@@ -13,3 +13,7 @@
 
 # HomeAssistant on Kubernetes
 - https://randombytes.substack.com/p/home-assistant-on-kubernetes-more
+
+
+# HomeAssistant Servervisord container?
+- https://peyanski.com/how-to-install-home-assistant-supervised-official-way/
