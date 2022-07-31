@@ -1,4 +1,9 @@
-# Leviton DZPA1-2BW
+# Leviton DZ15S-2AW switch
+- **Manual**: https://www.leviton.com/en/docs/DI-000-DZ15S-02A-W.pdf
+
+- 
+
+# Leviton DZPA1-2BW plug
 - **Manual**: https://www.leviton.com/en/docs/DI-000-DZPA1-02B-W.pdf
 
 - **Remove from Hub**
