@@ -1,7 +1,7 @@
 # Leviton DZ15S-2AW switch
 - **Manual**: https://www.leviton.com/en/docs/DI-000-DZ15S-02A-W.pdf
 
--** Remove from Hub**
+- ** Remove from Hub**
   - Place switch in programming mode
     - Press and hold the top of the paddle for 7 seconds until the light turns amber
   -  On hub enter zwave exclusion
