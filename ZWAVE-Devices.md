@@ -1,3 +1,6 @@
+# Leviton DZA15 Switch
+- **Manual**: https://www.leviton.com/en/docs/DI-000-DZS15-02A-W.PDF
+
 # Leviton DZ15S-2AW switch
 - **Manual**: https://www.leviton.com/en/docs/DI-000-DZ15S-02A-W.pdf
 
