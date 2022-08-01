@@ -1,3 +1,29 @@
+# Ecolink DWZWAVE2 door sensor
+- **Manual**: https://usermanual.wiki/Z-Wave/EcolinkDwzwave2EcoManualRev1.1165950890.pdf
+
+- **Remove from Hub**
+  -  Remove battery from sensor 
+  - On hub enter zwave exclusion
+    - Smartthings Hub
+        - Find hub under ZWave devices
+        - click hub
+        - click three dots
+        - zwave utilities
+        - exclusion
+  - insert battery
+
+- **Remove from Hub**
+  - Remove battery from sensor 
+  - in Home Assistant
+    - Settings
+    - Devices
+    - Z-Wave JS
+    - Configure
+    - Devices
+    - Add Device
+  - insert battery
+  - At this point you can rename the device to reflect it's function
+
 # Leviton DZA15 Switch
 - **Manual**: https://www.leviton.com/en/docs/DI-000-DZS15-02A-W.PDF
 
