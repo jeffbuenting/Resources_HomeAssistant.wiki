@@ -32,6 +32,9 @@
 # Fibaro Multi Sensor
 - **Manual**: https://manuals.fibaro.com/content/manuals/en/FGMS-001/FGMS-001-EN-T-v2.1.pdf
 
+- to include/exclude press the button 3 times really fast.
+  - the face will turn blue if you did it correctly.
+
 # Leviton DZA15 Switch
 - **Manual**: https://www.leviton.com/en/docs/DI-000-DZS15-02A-W.PDF
 
