@@ -29,6 +29,9 @@
   - insert battery
   - At this point you can rename the device to reflect it's function
 
+# Fibaro Multi Sensor
+- **Manual**: https://manuals.fibaro.com/content/manuals/en/FGMS-001/FGMS-001-EN-T-v2.1.pdf
+
 # Leviton DZA15 Switch
 - **Manual**: https://www.leviton.com/en/docs/DI-000-DZS15-02A-W.PDF
 
