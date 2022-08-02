@@ -1,6 +1,8 @@
 # Aeotec WallMote Quad
 - **Manual**: https://aeotec.freshdesk.com/support/solutions/articles/6000162392-wallmote-quad-user-guide-
 
+- this **blueprint** makes configuring simple: https://community.home-assistant.io/t/zwavejs-aeon-labs-aeotec-zw130-wallmote-quad-all-scenes-supported/290685
+
 # Ecolink DWZWAVE2 door sensor
 - **Manual**: https://usermanual.wiki/Z-Wave/EcolinkDwzwave2EcoManualRev1.1165950890.pdf
 
