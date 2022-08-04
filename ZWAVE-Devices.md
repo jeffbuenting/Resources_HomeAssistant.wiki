@@ -3,6 +3,11 @@
 
 - this **blueprint** makes configuring simple: https://community.home-assistant.io/t/zwavejs-aeon-labs-aeotec-zw130-wallmote-quad-all-scenes-supported/290685
 
+# Bond
+- how to find IP and token: http://docs-local.appbond.com/#section/Getting-Started/Check-Bond-Version
+
+- **Note**:  I had to use the bond app and open the device to find the token.  the command listed in the link did not find it probably because I did not know what my pin is.
+
 # Ecolink DWZWAVE2 door sensor
 - **Manual**: https://usermanual.wiki/Z-Wave/EcolinkDwzwave2EcoManualRev1.1165950890.pdf
 
