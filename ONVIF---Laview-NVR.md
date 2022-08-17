@@ -6,8 +6,7 @@
 
 - Home Assistant, after a reboot, can't log into NVR.
   - log shows: 
-    ``` 
-Logger: homeassistant.components.onvif
+    ``` Logger: homeassistant.components.onvif
 Source: components/onvif/device.py:99
 Integration: ONVIF (documentation, issues)
 First occurred: August 16, 2022 at 9:13:40 PM (1 occurrences)
